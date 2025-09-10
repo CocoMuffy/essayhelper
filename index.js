@@ -1,6 +1,8 @@
 const login = document.getElementById("login")
 const signUp = document.getElementById("signUp")
 let written = false;
+ const textarea = document.getElementById('essayBox');
+  const resultParagraph = document.getElementById('writtenWords');
 
 function logPage(){
     window.location.href = "./login.html"
@@ -15,6 +17,11 @@ function enterSite(){
 }
 
 function countCharacters(){
- const count = (s) = s.trim().split(/\s+/).length
- const s = (writtenWords)
+    if (writtenWords == ""){
+        document.getElementById("essayBox").placeholder="Enter Text, please.";
+    } else {
+        const c = (writtenWords)
+        const count = (c) = c.trim().split(/\c+/).length
+        document.getElementById("characters").innerText = c;
+    }
 }
